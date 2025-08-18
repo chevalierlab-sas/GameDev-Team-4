@@ -22,6 +22,7 @@ public class EnemyHealth : MonoBehaviour
         {
             anim.SetTrigger("hurt");
             isDamaged = true; // Set isDamaged to true when taking damage
+            print(currentHealth + " current health left");
         }
         else
         {

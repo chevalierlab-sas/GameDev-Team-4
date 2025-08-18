@@ -4,6 +4,8 @@ public class Projectile : MonoBehaviour
 {
     [SerializeField] private float speed;
     [SerializeField] private float maxTravelDistance; // distance maksimal bullet dapat bergerak sebelum despawn
+    [SerializeField] private AudioClip hitSound; // Sound to play when the projectile hits something
+    [SerializeField] private float bulletDamage = 1f; // Damage dealt by the projectile
 
     private float direction;
     private bool hit;
@@ -31,14 +33,15 @@ public class Projectile : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if(other.CompareTag("Enemy") || other.CompareTag("Ground"))
+        if (other.CompareTag("Enemy"))
         {
-            hit = true;
-            boxCollider.enabled = false;
-            anim.SetTrigger("Hit");
-            Deactivate();
-            print("HIt" + other.name);
+            BulletHit();
+            other.GetComponent<Health>().TakeDamage(bulletDamage); // Assuming the projectile deals 1 damage to enemies
         }
+        else if (other.CompareTag("Ground") || other.CompareTag("Trap")){
+            BulletHit();
+        }
+        print("Projectile hit: " + other.name);
 
     }
 
@@ -51,7 +54,7 @@ public class Projectile : MonoBehaviour
         startPos = transform.position;
 
         float localscaleX = transform.localScale.x;
-        if(Mathf.Sign(localscaleX) != _direction)
+        if (Mathf.Sign(localscaleX) != _direction)
             localscaleX = -localscaleX;
 
         transform.localScale = new Vector3(localscaleX, transform.localScale.y, transform.localScale.z);
@@ -62,5 +65,14 @@ public class Projectile : MonoBehaviour
         gameObject.SetActive(false);
         hit = false;
         boxCollider.enabled = true;
+    }
+
+    private void BulletHit()
+    {
+        SoundManager.Instance.PlaySound(hitSound); // Play hit sound when projectile hits something
+        hit = true;
+        boxCollider.enabled = false;
+        anim.SetTrigger("Hit");
+        Deactivate();
     }
 }

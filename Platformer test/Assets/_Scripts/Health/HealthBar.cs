@@ -3,7 +3,7 @@ using UnityEngine.UI;
 
 public class HealthBar : MonoBehaviour
 {
-    [SerializeField] private PlayerHealth playerHealth; // Reference to the PlayerHealth script
+    [SerializeField] private Health playerHealth; // Reference to the PlayerHealth script
     [SerializeField] private Image totalHealthBar;
     [SerializeField] private Image currentHealthBar;
 
@@ -17,5 +17,13 @@ public class HealthBar : MonoBehaviour
     void Update()
     {
         currentHealthBar.fillAmount = playerHealth.currentHealth / 10;
+        if (playerHealth.currentHealth <= playerHealth.startingHealth / 2)
+        {
+            currentHealthBar.color = new Color(1, 0, 0, 1); ; // Warna healthbar merah
+        }
+        else
+        {
+            currentHealthBar.color = new Color(0, 1, 0, 1); // Warna healthbar Hijau
+        }
     }
 }

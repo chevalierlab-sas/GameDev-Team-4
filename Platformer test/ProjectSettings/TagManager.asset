@@ -7,6 +7,10 @@ TagManager:
   - Ground
   - Enemy
   - Hitbox
+  - RespawnPoint
+  - Trap
+  - EnemyJump
+  - Portal
   layers:
   - Default
   - TransparentFX
@@ -18,7 +22,7 @@ TagManager:
   - Wall
   - Player
   - Enemy
-  - 
+  - TileMapUI
   - 
   - 
   - 
@@ -56,11 +60,17 @@ TagManager:
   - name: Player
     uniqueID: 4103185425
     locked: 0
+  - name: Attack
+    uniqueID: 203457733
+    locked: 0
   - name: Ground
     uniqueID: 3183242729
     locked: 0
   - name: Collectible
     uniqueID: 3307503075
+    locked: 0
+  - name: DialogueBox
+    uniqueID: 426553265
     locked: 0
   m_RenderingLayers:
   - Default

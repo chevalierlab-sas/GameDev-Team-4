@@ -1,0 +1,192 @@
+{
+  "player_build_data": [
+    {
+      "type": "playerBuildTimingData",
+      "msg": {
+        "build_event_id": "080c3cc52861ea84cb7f86cd9a743a61",
+        "build_player": 51808,
+        "preprocess_player": 100,
+        "produce_player_script_assemblies": 27250,
+        "build_scripts_dlls": 46,
+        "writing_asset_files": 740,
+        "postprocess_built_player": 19218,
+        "node_summary_table": [
+          {
+            "name": "Csc",
+            "duration": 729
+          },
+          {
+            "name": "Csc",
+            "duration": 668
+          },
+          {
+            "name": "Csc",
+            "duration": 1583
+          },
+          {
+            "name": "Csc",
+            "duration": 1057
+          },
+          {
+            "name": "Csc",
+            "duration": 447
+          },
+          {
+            "name": "Csc",
+            "duration": 750
+          },
+          {
+            "name": "Csc",
+            "duration": 830
+          },
+          {
+            "name": "Csc",
+            "duration": 672
+          },
+          {
+            "name": "Csc",
+            "duration": 273
+          },
+          {
+            "name": "Csc",
+            "duration": 149
+          },
+          {
+            "name": "Csc",
+            "duration": 1788
+          },
+          {
+            "name": "Csc",
+            "duration": 2397
+          },
+          {
+            "name": "Csc",
+            "duration": 1044
+          },
+          {
+            "name": "Csc",
+            "duration": 468
+          },
+          {
+            "name": "Csc",
+            "duration": 606
+          },
+          {
+            "name": "Csc",
+            "duration": 463
+          },
+          {
+            "name": "Csc",
+            "duration": 663
+          },
+          {
+            "name": "Csc",
+            "duration": 359
+          },
+          {
+            "name": "Csc",
+            "duration": 625
+          },
+          {
+            "name": "Csc",
+            "duration": 573
+          },
+          {
+            "name": "Csc",
+            "duration": 1788
+          },
+          {
+            "name": "Csc",
+            "duration": 1497
+          },
+          {
+            "name": "Csc",
+            "duration": 354
+          },
+          {
+            "name": "Csc",
+            "duration": 1313
+          },
+          {
+            "name": "Csc",
+            "duration": 564
+          },
+          {
+            "name": "Csc",
+            "duration": 327
+          },
+          {
+            "name": "Csc",
+            "duration": 925
+          },
+          {
+            "name": "Csc",
+            "duration": 499
+          },
+          {
+            "name": "Csc",
+            "duration": 704
+          },
+          {
+            "name": "Csc",
+            "duration": 311
+          },
+          {
+            "name": "Csc",
+            "duration": 606
+          },
+          {
+            "name": "Csc",
+            "duration": 354
+          },
+          {
+            "name": "Csc",
+            "duration": 1114
+          },
+          {
+            "name": "Csc",
+            "duration": 1034
+          },
+          {
+            "name": "Csc",
+            "duration": 338
+          },
+          {
+            "name": "Csc",
+            "duration": 1625
+          },
+          {
+            "name": "Csc",
+            "duration": 578
+          },
+          {
+            "name": "Csc",
+            "duration": 903
+          },
+          {
+            "name": "Csc",
+            "duration": 381
+          },
+          {
+            "name": "Csc",
+            "duration": 295
+          },
+          {
+            "name": "UnityLinker.exe",
+            "duration": 265
+          }
+        ]
+      },
+      "version": 1
+    },
+    {
+      "type": "unityLinkerData",
+      "msg": {
+        "build_event_id": "080c3cc52861ea84cb7f86cd9a743a61",
+        "node_executed": true,
+        "option_rule_set": "Copy"
+      },
+      "version": 1
+    }
+  ]
+}
